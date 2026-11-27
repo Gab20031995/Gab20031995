@@ -14,8 +14,8 @@ Estudiante de **Ingeniería en Ciencia de Datos** (LEAD University) con más de 
 
 ## Herramientas
 
-**Datos:** Python (pandas, scikit-learn) · R · SQL · MongoDB · Tableau
-**Ingeniería:** Git · Docker · FastAPI · Streamlit · Google Colab
+- **Datos:** Python (pandas, scikit-learn) · R · SQL · MongoDB · Tableau
+- **Ingeniería:** Git · Docker · FastAPI · Streamlit · Google Colab
 
 ## Contacto
 
