@@ -1,6 +1,6 @@
 # Hola, soy Gabriel Corrales 👋
 
-Estudiante de **Ingeniería en Ciencia de Datos** (LEAD University) con más de 5 años en reclutamiento y más de 10 en operaciones de retail en Costa Rica. Uno análisis de datos con conocimiento del negocio y de las personas para trabajar en **Business Intelligence** y **People Analytics**.
+Estudiante de Ingeniería en Ciencia de Datos en LEAD University, con más de 5 años de experiencia en reclutamiento y selección y más de 10 años en operaciones de retail en Costa Rica. Combino el análisis de datos, la tecnología y el conocimiento del negocio para transformar información en insights que apoyen la toma de decisiones, con enfoque en Business Intelligence, People Analytics y transformación digital.
 
 ## Proyectos destacados
 
