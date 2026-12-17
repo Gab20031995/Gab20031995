@@ -10,11 +10,10 @@ Estudiante de Ingeniería en Ciencia de Datos en LEAD University, con más de 5 
 | [predict_jps](https://github.com/Gab20031995/predict_jps) | Validación de modelos con series temporales: ¿hay señal o es azar? | Python, LightGBM, FastAPI |
 | [nutrialianza-monitoreo](https://github.com/Gab20031995/nutrialianza-monitoreo) | Monitoreo de servicios con métricas y logs centralizados | Docker, Prometheus, Grafana, Loki |
 
-**En construcción:** análisis de rotación de personal (People Analytics) y análisis de votaciones de la Asamblea Legislativa de Costa Rica.
 
 ## Herramientas
 
-- **Datos:** Python (pandas, scikit-learn) · R · SQL · MongoDB · Tableau
+- **Datos:** Python (pandas, scikit-learn) · R · SQL · MongoDB · Tableau · Power BI · Microsoft Fabric
 - **Ingeniería:** Git · Docker · FastAPI · Streamlit · Google Colab
 
 ## Contacto
